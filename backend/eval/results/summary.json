@@ -1,0 +1,245 @@
+{
+  "matrix": {
+    "n_runs": 720,
+    "status_counts": {
+      "optimal": 161,
+      "guidelines_relaxed": 144,
+      "budget_limited": 415,
+      "infeasible": 0
+    },
+    "adequate_runs": 305,
+    "pct_targets_met_95_in_adequate": 100.0,
+    "min_adequacy_in_adequate": 98.6,
+    "cost_within_budget_pct": 100.0,
+    "budget_limited_mean_adequacy": {
+      "energy": 71.6,
+      "protein": 115.6,
+      "fibre": 196.0,
+      "calcium": 79.7,
+      "iron": 111.0,
+      "vit_a": 94.2,
+      "folate": 136.8,
+      "vit_c": 105.7,
+      "zinc": 83.9
+    },
+    "solve_ms": {
+      "mean": 11.5,
+      "p50": 12.6,
+      "p95": 17.6,
+      "max": 34.2
+    },
+    "status_by_ppd": {
+      "20": {
+        "optimal": 0,
+        "guidelines_relaxed": 0,
+        "budget_limited": 144
+      },
+      "25": {
+        "optimal": 0,
+        "guidelines_relaxed": 8,
+        "budget_limited": 136
+      },
+      "30": {
+        "optimal": 0,
+        "guidelines_relaxed": 41,
+        "budget_limited": 103
+      },
+      "40": {
+        "optimal": 47,
+        "guidelines_relaxed": 69,
+        "budget_limited": 28
+      },
+      "50": {
+        "optimal": 114,
+        "guidelines_relaxed": 26,
+        "budget_limited": 4
+      }
+    },
+    "adequate_share_lowbudget": {
+      "no_pds": 0.0,
+      "with_pds": 5.6
+    },
+    "min_cost_ppd": {
+      "H1 rural family of 5|delhi|veg": 44.4,
+      "H1 rural family of 5|delhi|egg": 44.4,
+      "H1 rural family of 5|delhi|nonveg": 44.4,
+      "H1 rural family of 5|delhi|jain": 45.7,
+      "H1 rural family of 5|lucknow|veg": 41.8,
+      "H1 rural family of 5|lucknow|egg": 41.8,
+      "H1 rural family of 5|lucknow|nonveg": 41.8,
+      "H1 rural family of 5|lucknow|jain": 42.9,
+      "H1 rural family of 5|patna|veg": 41.3,
+      "H1 rural family of 5|patna|egg": 41.3,
+      "H1 rural family of 5|patna|nonveg": 41.3,
+      "H1 rural family of 5|patna|jain": 42.5,
+      "H2 family of 4|delhi|veg": 40.6,
+      "H2 family of 4|delhi|egg": 40.6,
+      "H2 family of 4|delhi|nonveg": 40.6,
+      "H2 family of 4|delhi|jain": 42.1,
+      "H2 family of 4|lucknow|veg": 38.4,
+      "H2 family of 4|lucknow|egg": 38.4,
+      "H2 family of 4|lucknow|nonveg": 38.4,
+      "H2 family of 4|lucknow|jain": 39.6,
+      "H2 family of 4|patna|veg": 38.0,
+      "H2 family of 4|patna|egg": 38.0,
+      "H2 family of 4|patna|nonveg": 38.0,
+      "H2 family of 4|patna|jain": 39.1
+    },
+    "pds_min_cost_saving_pct": {
+      "mean": 12.5,
+      "min": 7.9,
+      "max": 16.3
+    }
+  },
+  "solvers": {
+    "HiGHS": {
+      "900": {
+        "status": "budget_limited",
+        "cost": 900.27,
+        "ms_median": 14.2,
+        "ms_max": 18.6
+      },
+      "1300": {
+        "status": "guidelines_relaxed",
+        "cost": 1265.48,
+        "ms_median": 9.0,
+        "ms_max": 14.8
+      },
+      "2500": {
+        "status": "optimal",
+        "cost": 1554.52,
+        "ms_median": 4.6,
+        "ms_max": 5.8
+      }
+    },
+    "PULP_CBC_CMD": {
+      "900": {
+        "status": "budget_limited",
+        "cost": 900.67,
+        "ms_median": 160.9,
+        "ms_max": 180.9
+      },
+      "1300": {
+        "status": "guidelines_relaxed",
+        "cost": 1265.48,
+        "ms_median": 99.4,
+        "ms_max": 119.3
+      },
+      "2500": {
+        "status": "optimal",
+        "cost": 1554.52,
+        "ms_median": 46.4,
+        "ms_max": 65.8
+      }
+    },
+    "same_cost_both_solvers": true
+  },
+  "pipeline": {
+    "n": 60,
+    "p50_ms": 109.4,
+    "p95_ms": 126.8,
+    "max_ms": 134.3,
+    "template_validation_pass_pct": 100.0
+  },
+  "habitual": {
+    "H1 rural family of 5": {
+      "habitual_cost": 1337.3,
+      "habitual_adequacy": {
+        "energy": 93.0,
+        "protein": 120.1,
+        "fibre": 138.1,
+        "calcium": 28.2,
+        "iron": 48.6,
+        "vit_a": 8.7,
+        "folate": 68.5,
+        "vit_c": 66.6,
+        "zinc": 69.6
+      },
+      "habitual_targets_met": 2,
+      "thaliwise_same_budget_status": "guidelines_relaxed",
+      "thaliwise_same_budget_cost": 1265.48,
+      "thaliwise_same_budget_adequacy": {
+        "energy": 100.0,
+        "protein": 144.0,
+        "fibre": 241.6,
+        "calcium": 100.1,
+        "iron": 100.1,
+        "vit_a": 100.0,
+        "folate": 147.8,
+        "vit_c": 113.9,
+        "zinc": 105.0
+      },
+      "thaliwise_same_budget_targets_met": 9,
+      "thaliwise_full_cost": 1554.52,
+      "relaxed_cost": 1265.48
+    },
+    "H2 family of 4": {
+      "habitual_cost": 996.6,
+      "habitual_adequacy": {
+        "energy": 93.0,
+        "protein": 136.5,
+        "fibre": 138.1,
+        "calcium": 30.6,
+        "iron": 59.7,
+        "vit_a": 9.1,
+        "folate": 71.5,
+        "vit_c": 70.6,
+        "zinc": 79.4
+      },
+      "habitual_targets_met": 2,
+      "thaliwise_same_budget_status": "guidelines_relaxed",
+      "thaliwise_same_budget_cost": 920.43,
+      "thaliwise_same_budget_adequacy": {
+        "energy": 100.0,
+        "protein": 150.2,
+        "fibre": 194.2,
+        "calcium": 100.1,
+        "iron": 99.9,
+        "vit_a": 99.9,
+        "folate": 138.4,
+        "vit_c": 111.6,
+        "zinc": 105.9
+      },
+      "thaliwise_same_budget_targets_met": 9,
+      "thaliwise_full_cost": 1137.78,
+      "relaxed_cost": 920.43
+    },
+    "H3 pregnant mother": {
+      "habitual_cost": 890.7,
+      "habitual_adequacy": {
+        "energy": 93.0,
+        "protein": 130.9,
+        "fibre": 138.1,
+        "calcium": 35.0,
+        "iron": 73.1,
+        "vit_a": 10.6,
+        "folate": 53.2,
+        "vit_c": 74.7,
+        "zinc": 82.8
+      },
+      "habitual_targets_met": 2,
+      "thaliwise_same_budget_status": "guidelines_relaxed",
+      "thaliwise_same_budget_cost": 788.25,
+      "thaliwise_same_budget_adequacy": {
+        "energy": 100.1,
+        "protein": 144.1,
+        "fibre": 195.1,
+        "calcium": 100.3,
+        "iron": 121.6,
+        "vit_a": 99.7,
+        "folate": 100.0,
+        "vit_c": 99.7,
+        "zinc": 110.3
+      },
+      "thaliwise_same_budget_targets_met": 9,
+      "thaliwise_full_cost": 997.1,
+      "relaxed_cost": 788.25
+    }
+  },
+  "published_case": {
+    "reference_inr_per_day": 204,
+    "thaliwise_full_guidelines_inr_per_day": 151.8,
+    "thaliwise_nutrients_only_inr_per_day": 118.8,
+    "difference_pct_full": -25.6
+  }
+}

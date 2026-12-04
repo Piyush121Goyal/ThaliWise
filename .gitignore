@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.db
+.env
+.coverage
+node_modules/
+dist/
+.pytest_cache/
+*.log
+backend/eval/results/llm_eval_partial.json

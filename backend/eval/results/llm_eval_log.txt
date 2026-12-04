@@ -1,0 +1,96 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+  [assign] H1 rural family of 5 veg: llm:groq after 1 attempt(s)
+  [assign] H2 family of 4 egg: llm:groq after 1 attempt(s)
+  [assign] H3 pregnant mother nonveg: llm:groq after 1 attempt(s)
+  [assign] H4 elderly couple veg: llm:groq after 1 attempt(s)
+  [assign] H5 migrant worker egg: llm:groq after 1 attempt(s)
+  [assign] H6 lactating mother nonveg: llm:groq after 1 attempt(s)
+  [assign] H1 rural family of 5 veg: llm:groq after 1 attempt(s)
+  [assign] H2 family of 4 egg: llm:groq after 1 attempt(s)
+  [assign] H3 pregnant mother nonveg: llm:groq after 1 attempt(s)
+  [assign] H4 elderly couple veg: llm:groq after 1 attempt(s)
+  [assign] H5 migrant worker egg: llm:groq after 1 attempt(s)
+  [assign] H6 lactating mother nonveg: llm:groq after 1 attempt(s)
+  [grams] H1 rural family of 5 veg: llm:groq after 3 attempt(s)
+  [grams] H2 family of 4 egg: template after 3 attempt(s)
+  [grams] H3 pregnant mother nonveg: llm:groq after 3 attempt(s)
+  [grams] H4 elderly couple veg: template after 3 attempt(s)
+  [grams] H5 migrant worker egg: template after 3 attempt(s)
+  [grams] H6 lactating mother nonveg: template after 3 attempt(s)
+  [grams] H1 rural family of 5 veg: template after 3 attempt(s)
+  [grams] H2 family of 4 egg: template after 3 attempt(s)
+  [grams] H3 pregnant mother nonveg: llm:groq after 3 attempt(s)
+  [grams] H4 elderly couple veg: template after 3 attempt(s)
+  [grams] H5 migrant worker egg: template after 3 attempt(s)
+  [grams] H6 lactating mother nonveg: template after 3 attempt(s)
+  [llm-only] H1 rural family of 5 veg: targets met 0, error=
+  [llm-only] H2 family of 4 egg: targets met 0, error=
+  [llm-only] H3 pregnant mother nonveg: targets met None, error=Groq HTTP 429: {"error":{"message":"Rate limit reached for m
+  [llm-only] H4 elderly couple veg: targets met 1, error=
+  [llm-only] H5 migrant worker egg: targets met None, error=Groq HTTP 429: {"error":{"message":"Rate limit reached for m
+  [llm-only] H6 lactating mother nonveg: targets met 0, error=
+  [llm-only] H1 rural family of 5 veg: targets met None, error=Groq HTTP 429: {"error":{"message":"Rate limit reached for m
+  [llm-only] H2 family of 4 egg: targets met 0, error=
+  [llm-only] H3 pregnant mother nonveg: targets met None, error=Groq HTTP 429: {"error":{"message":"Rate limit reached for m
+  [llm-only] H4 elderly couple veg: targets met 2, error=
+  [llm-only] H5 migrant worker egg: targets met None, error=Groq HTTP 429: {"error":{"message":"Rate limit reached for m
+  [llm-only] H6 lactating mother nonveg: targets met 0, error=
+{
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "date": "2026-11-23",
+ "assign": {
+  "n": 12,
+  "first_pass_pct": 100.0,
+  "llm_accepted_pct": 100.0,
+  "final_valid_pct": 100.0,
+  "mean_attempts": 1,
+  "accepted_by_attempt": {
+   "1": 12,
+   "2": 0,
+   "3": 0
+  },
+  "llm_latency_ms_median": 6906,
+  "total_ms_median": 7519,
+  "api_errors": 0,
+  "foods_placed_by_llm_pct_mean": 100.0
+ },
+ "grams": {
+  "n": 12,
+  "first_pass_pct": 0.0,
+  "llm_accepted_pct": 25.0,
+  "final_valid_pct": 100.0,
+  "mean_attempts": 3,
+  "accepted_by_attempt": {
+   "1": 0,
+   "2": 0,
+   "3": 3
+  },
+  "llm_latency_ms_median": 102889,
+  "total_ms_median": 892046,
+  "api_errors": 17,
+  "foods_placed_by_llm_pct_mean": null
+ },
+ "llm_only": {
+  "n": 12,
+  "scored": 7,
+  "api_errors": 5,
+  "pass_pct": 0.0,
+  "mean_targets_met": 0.43,
+  "within_budget_pct": 100.0,
+  "valid_ids_pct": 28.6,
+  "mean_adequacy": {
+   "energy": 26.7,
+   "protein": 42.4,
+   "fibre": 50.3,
+   "calcium": 14.3,
+   "iron": 21.5,
+   "vit_a": 10.9,
+   "folate": 37.0,
+   "vit_c": 61.4,
+   "zinc": 22.8
+  },
+  "mean_cost_vs_budget_pct": 40.8
+ }
+}

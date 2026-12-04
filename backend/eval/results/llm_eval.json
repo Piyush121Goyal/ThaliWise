@@ -1,0 +1,969 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "date": "2026-11-23",
+  "assign": {
+    "n": 12,
+    "first_pass_pct": 100.0,
+    "llm_accepted_pct": 100.0,
+    "final_valid_pct": 100.0,
+    "mean_attempts": 1,
+    "accepted_by_attempt": {
+      "1": 12,
+      "2": 0,
+      "3": 0
+    },
+    "llm_latency_ms_median": 6906,
+    "total_ms_median": 7519,
+    "api_errors": 0,
+    "foods_placed_by_llm_pct_mean": 100.0,
+    "runs": [
+      {
+        "household": "H1 rural family of 5",
+        "diet": "veg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 12391,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 14604
+      },
+      {
+        "household": "H2 family of 4",
+        "diet": "egg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 7071,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 8180
+      },
+      {
+        "household": "H3 pregnant mother",
+        "diet": "nonveg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 8087,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 8490
+      },
+      {
+        "household": "H4 elderly couple",
+        "diet": "veg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 6091,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 6490
+      },
+      {
+        "household": "H5 migrant worker",
+        "diet": "egg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 7726,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": [
+              "att a"
+            ]
+          }
+        ],
+        "total_ms": 8135
+      },
+      {
+        "household": "H6 lactating mother",
+        "diet": "nonveg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 7654,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 8067
+      },
+      {
+        "household": "H1 rural family of 5",
+        "diet": "veg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 5332,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 5739
+      },
+      {
+        "household": "H2 family of 4",
+        "diet": "egg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 6740,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 7137
+      },
+      {
+        "household": "H3 pregnant mother",
+        "diet": "nonveg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 6533,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 7063
+      },
+      {
+        "household": "H4 elderly couple",
+        "diet": "veg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 6536,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 6959
+      },
+      {
+        "household": "H5 migrant worker",
+        "diet": "egg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 7445,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 7853
+      },
+      {
+        "household": "H6 lactating mother",
+        "diet": "nonveg",
+        "generator": "llm:groq",
+        "attempts": 1,
+        "first_pass": true,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "assign",
+            "latency_ms": 6668,
+            "passed": true,
+            "issues": [],
+            "foods_placed_by_llm_pct": 100.0,
+            "auto_placed": [],
+            "dropped": []
+          }
+        ],
+        "total_ms": 7185
+      }
+    ]
+  },
+  "grams": {
+    "n": 12,
+    "first_pass_pct": 0.0,
+    "llm_accepted_pct": 25.0,
+    "final_valid_pct": 100.0,
+    "mean_attempts": 3,
+    "accepted_by_attempt": {
+      "1": 0,
+      "2": 0,
+      "3": 3
+    },
+    "llm_latency_ms_median": 102889,
+    "total_ms_median": 892046,
+    "api_errors": 17,
+    "foods_placed_by_llm_pct_mean": null,
+    "runs": [
+      {
+        "household": "H1 rural family of 5",
+        "diet": "veg",
+        "generator": "llm:groq",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "grams",
+            "latency_ms": 10357,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -15.9%, protein -23.6%, fibre -30.1%, calcium -45.2%, iron -33.2%, vit_a -51.0%, folate -42.2%, vit_c -50.8%, zinc -26.7%",
+              "Cost drift -23.6% vs optimiser.",
+              "Food quantities changed >15%: bajra -43%, ragi -57%, kala_chana -57%, til -28%, sweet_potato -43%, onion -43%"
+            ]
+          },
+          {
+            "attempt": 2,
+            "mode": "grams",
+            "latency_ms": 11779,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -54.5%, protein -57.0%, fibre -57.9%, calcium -67.5%, iron -53.6%, vit_a -68.3%, folate -65.0%, vit_c -69.7%, zinc -55.0%",
+              "Cost drift -60.2% vs optimiser.",
+              "Food quantities changed >15%: rice -55%, atta -70%, ragi -52%, kala_chana -84%, til -84%, sweet_potato -58%"
+            ]
+          },
+          {
+            "attempt": 3,
+            "mode": "grams",
+            "latency_ms": 131558,
+            "passed": true,
+            "issues": []
+          }
+        ],
+        "total_ms": 154084
+      },
+      {
+        "household": "H2 family of 4",
+        "diet": "egg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 2,
+            "mode": "grams",
+            "latency_ms": 98807,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -11.3%, protein -28.0%, fibre -37.2%, calcium -40.2%, iron -39.4%, vit_a -57.0%, folate -46.1%, vit_c -55.3%, zinc -30.1%",
+              "Cost drift -17.4% vs optimiser.",
+              "Food quantities changed >15%: atta -43%, bajra -43%, ragi -29%, kala_chana -57%, sweet_potato -57%, onion +15%"
+            ]
+          },
+          {
+            "attempt": 3,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          }
+        ],
+        "total_ms": 1019069
+      },
+      {
+        "household": "H3 pregnant mother",
+        "diet": "nonveg",
+        "generator": "llm:groq",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "grams",
+            "latency_ms": 189646,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -54.0%, protein -52.8%, fibre -56.1%, calcium -60.8%, iron -57.5%, vit_a -68.3%, folate -62.1%, vit_c -70.4%, zinc -53.8%",
+              "Cost drift -57.0% vs optimiser.",
+              "Food quantities changed >15%: rice -43%, atta -57%, bajra -57%, ragi -57%, kala_chana -57%, sweet_potato -57%"
+            ]
+          },
+          {
+            "attempt": 2,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 3,
+            "mode": "grams",
+            "latency_ms": 192611,
+            "passed": true,
+            "issues": []
+          }
+        ],
+        "total_ms": 840816
+      },
+      {
+        "household": "H4 elderly couple",
+        "diet": "veg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 2,
+            "mode": "grams",
+            "latency_ms": 102889,
+            "passed": false,
+            "issues": [
+              "Unknown foods: ['water'].",
+              "Foods outside diet/basket: ['jaggery'].",
+              "Nutrient drift above 5%: energy -19.9%, protein -30.5%, fibre -30.8%, calcium -45.4%, iron -33.6%, vit_a -47.4%, folate -40.6%, vit_c -43.6%, zinc -32.2%",
+              "Cost drift -24.4% vs optimiser."
+            ]
+          },
+          {
+            "attempt": 3,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          }
+        ],
+        "total_ms": 1023524
+      },
+      {
+        "household": "H5 migrant worker",
+        "diet": "egg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "grams",
+            "latency_ms": 11462,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -16.0%, protein -14.0%, fibre -14.6%, calcium -16.3%, iron -18.1%, vit_a -8.9%, folate -8.4%, vit_c -6.4%, zinc -17.3%",
+              "Cost drift -13.9% vs optimiser.",
+              "Food quantities changed >15%: bajra -50%, ragi -43%, sweet_potato -42%"
+            ]
+          },
+          {
+            "attempt": 2,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 3,
+            "mode": "grams",
+            "latency_ms": 193778,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy +7.6%, calcium -7.5%, vit_a -14.5%, folate -9.4%, vit_c -13.3%",
+              "Food quantities changed >15%: kala_chana -43%"
+            ]
+          }
+        ],
+        "total_ms": 661825
+      },
+      {
+        "household": "H6 lactating mother",
+        "diet": "nonveg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 2,
+            "mode": "grams",
+            "latency_ms": 127069,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: fibre -8.8%, calcium -44.2%, iron -15.1%, vit_a -57.0%, folate -33.3%, vit_c -56.2%, zinc -6.0%",
+              "Cost drift -18.2% vs optimiser.",
+              "Food quantities changed >15%: rice +29%, atta +29%, bajra -43%, ragi -43%, kala_chana -57%, sweet_potato -57%"
+            ]
+          },
+          {
+            "attempt": 3,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          }
+        ],
+        "total_ms": 1037779
+      },
+      {
+        "household": "H1 rural family of 5",
+        "diet": "veg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "grams",
+            "latency_ms": 218221,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -31.9%, protein -31.2%, fibre -33.8%, calcium -45.1%, iron -34.7%, vit_a -50.8%, folate -44.1%, vit_c -49.7%, zinc -31.9%",
+              "Cost drift -37.1% vs optimiser.",
+              "Food quantities changed >15%: atta -29%, bajra -29%, ragi -28%, kala_chana -57%, til -57%, sweet_potato -43%"
+            ]
+          },
+          {
+            "attempt": 2,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 3,
+            "mode": "grams",
+            "latency_ms": 190553,
+            "passed": false,
+            "issues": [
+              "Unknown foods: ['water'].",
+              "Nutrient drift above 5%: energy -41.4%, protein -48.5%, fibre -54.2%, calcium -46.2%, iron -52.6%, vit_a -50.9%, folate -51.9%, vit_c -49.6%, zinc -49.5%",
+              "Cost drift -42.2% vs optimiser.",
+              "Food quantities changed >15%: atta -80%, bajra -29%, ragi -43%, kala_chana -43%, til -28%, sweet_potato -43%"
+            ]
+          }
+        ],
+        "total_ms": 864653
+      },
+      {
+        "household": "H2 family of 4",
+        "diet": "egg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 2,
+            "mode": "grams",
+            "latency_ms": 93792,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy +13.8%, fibre -13.6%, calcium -40.5%, iron -20.2%, vit_a -59.7%, folate -38.7%, vit_c -57.2%, zinc -7.7%",
+              "Food quantities changed >15%: rice +29%, bajra -28%, kala_chana -43%, til -43%, sweet_potato -43%, onion +30%"
+            ]
+          },
+          {
+            "attempt": 3,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          }
+        ],
+        "total_ms": 1011125
+      },
+      {
+        "household": "H3 pregnant mother",
+        "diet": "nonveg",
+        "generator": "llm:groq",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "grams",
+            "latency_ms": 152575,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: fibre -10.8%, calcium -40.0%, iron -13.2%, vit_a -54.7%, folate -33.2%, vit_c -49.9%, zinc -5.7%",
+              "Cost drift -9.3% vs optimiser.",
+              "Food quantities changed >15%: rice +18%, ragi -29%, kala_chana -57%, sweet_potato -57%, onion +43%, chaulai -57%"
+            ]
+          },
+          {
+            "attempt": 2,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 3,
+            "mode": "grams",
+            "latency_ms": 175523,
+            "passed": true,
+            "issues": []
+          }
+        ],
+        "total_ms": 781764
+      },
+      {
+        "household": "H4 elderly couple",
+        "diet": "veg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 2,
+            "mode": "grams",
+            "latency_ms": 8543,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -47.9%, protein -52.4%, fibre -50.4%, calcium -60.6%, iron -52.7%, vit_a -58.3%, folate -56.6%, vit_c -55.5%, zinc -51.5%",
+              "Cost drift -49.5% vs optimiser.",
+              "Food quantities changed >15%: atta -41%, bajra -58%, ragi -73%, maize -46%, kala_chana -59%, soya -73%"
+            ]
+          },
+          {
+            "attempt": 3,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          }
+        ],
+        "total_ms": 919439
+      },
+      {
+        "household": "H5 migrant worker",
+        "diet": "egg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "mode": "grams",
+            "latency_ms": 46976,
+            "passed": false,
+            "issues": [
+              "Unknown foods: ['water'].",
+              "Nutrient drift above 5%: energy -17.4%, protein -18.7%, fibre -19.8%, calcium -21.2%, iron -18.6%, vit_a -20.5%, folate -20.1%, vit_c -18.0%, zinc -18.5%",
+              "Cost drift -18.9% vs optimiser.",
+              "Food quantities changed >15%: ragi -29%, kala_chana -43%, sweet_potato -43%"
+            ]
+          },
+          {
+            "attempt": 2,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 3,
+            "mode": "grams",
+            "latency_ms": 93374,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy +20.8%, vit_c +16.1%",
+              "Cost drift +29.7% vs optimiser."
+            ]
+          }
+        ],
+        "total_ms": 597799
+      },
+      {
+        "household": "H6 lactating mother",
+        "diet": "nonveg",
+        "generator": "template",
+        "attempts": 3,
+        "first_pass": false,
+        "final_valid": true,
+        "log": [
+          {
+            "attempt": 1,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          },
+          {
+            "attempt": 2,
+            "mode": "grams",
+            "latency_ms": 102456,
+            "passed": false,
+            "issues": [
+              "Nutrient drift above 5%: energy -24.0%, protein -23.1%, fibre -26.6%, calcium -48.5%, iron -29.5%, vit_a -62.2%, folate -44.1%, vit_c -58.6%, zinc -24.7%",
+              "Cost drift -32.6% vs optimiser.",
+              "Food quantities changed >15%: bajra -28%, ragi -43%, kala_chana -43%, sweet_potato -57%, onion -29%, tomato -29%"
+            ]
+          },
+          {
+            "attempt": 3,
+            "passed": false,
+            "issues": [
+              "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, "
+            ]
+          }
+        ],
+        "total_ms": 1013958
+      }
+    ]
+  },
+  "llm_only": {
+    "n": 12,
+    "scored": 7,
+    "api_errors": 5,
+    "pass_pct": 0.0,
+    "mean_targets_met": 0.43,
+    "within_budget_pct": 100.0,
+    "valid_ids_pct": 28.6,
+    "mean_adequacy": {
+      "energy": 26.7,
+      "protein": 42.4,
+      "fibre": 50.3,
+      "calcium": 14.3,
+      "iron": 21.5,
+      "vit_a": 10.9,
+      "folate": 37.0,
+      "vit_c": 61.4,
+      "zinc": 22.8
+    },
+    "mean_cost_vs_budget_pct": 40.8,
+    "runs": [
+      {
+        "household": "H1 rural family of 5",
+        "diet": "veg",
+        "budget": 1400,
+        "raw_excerpt": "{\"error\": \"Unable to generate the detailed 7-day meal plan with all required nutritional calculations, budget constraints, and ingredient listings within the response limits.\"}",
+        "latency_ms": 32133,
+        "valid_ids": true,
+        "cost": 0,
+        "within_budget": true,
+        "adequacy": {
+          "energy": 0.0,
+          "protein": 0.0,
+          "fibre": 0.0,
+          "calcium": 0.0,
+          "iron": 0.0,
+          "vit_a": 0.0,
+          "folate": 0.0,
+          "vit_c": 0.0,
+          "zinc": 0.0
+        },
+        "targets_met": 0,
+        "days": 0,
+        "passes": false
+      },
+      {
+        "household": "H2 family of 4",
+        "diet": "egg",
+        "budget": 1120,
+        "raw_excerpt": "{\"days\": [{\"day\": 1, \"meals\": [{\"meal\": \"breakfast\", \"dish_en\": \"Poha with peanuts\", \"dish_hi\": \"पोहे और मूंगफली\", \"ingredients\": [{\"food_id\": \"poha\", \"grams\": 120}, {\"food_id\": \"peanut\", \"grams\": 15}, {\"food_id\": \"onion\", \"grams\": 30}, {\"food_id\": \"tomato\", \"grams\": 20}, {\"food_id\": \"mustard_oil\", \"grams\": 5}], \"recipe\": [\"Heat oil, sauté onions and tomatoes, add poha and peanuts, cook 5 minutes.\", \"Season and serve hot.\"]}, {\"meal\": \"lunch\", \"dish_en\": \"Rice, dal and mixed veg\", \"dish_hi\": \"चावल, दाल और मिश्रित सब्ज़ी\", \"ingredients\": [{\"food_id\": \"rice\", \"grams\": 200}, {\"food_id\": \"toor_dal",
+        "latency_ms": 9479,
+        "valid_ids": false,
+        "cost": 394.3,
+        "within_budget": true,
+        "adequacy": {
+          "energy": 26.5,
+          "protein": 50.3,
+          "fibre": 45.8,
+          "calcium": 13.3,
+          "iron": 22.8,
+          "vit_a": 12.3,
+          "folate": 41.6,
+          "vit_c": 66.3,
+          "zinc": 27.3
+        },
+        "targets_met": 0,
+        "days": 7,
+        "passes": false
+      },
+      {
+        "household": "H3 pregnant mother",
+        "diet": "nonveg",
+        "budget": 840,
+        "error": "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, ",
+        "passes": false
+      },
+      {
+        "household": "H4 elderly couple",
+        "diet": "veg",
+        "budget": 560,
+        "raw_excerpt": "{\"days\": [{\"day\": 1, \"meals\": [{\"meal\": \"breakfast\", \"dish_en\": \"Poha with peas\", \"dish_hi\": \"पोहे और मटर\", \"ingredients\": [{\"food_id\": \"poha\", \"grams\": 80}, {\"food_id\": \"onion\", \"grams\": 30}, {\"food_id\": \"peas\", \"grams\": 40}, {\"food_id\": \"mustard_oil\", \"grams\": 5}], \"recipe\": [\"Heat oil, sauté onion.\", \"Add poha and peas, cook 5 min.\"]}, {\"meal\": \"lunch\", \"dish_en\": \"Rice with toor dal and spinach\", \"dish_hi\": \"चावल, तूर दाल और पालक\", \"ingredients\": [{\"food_id\": \"rice\", \"grams\": 120}, {\"food_id\": \"toor_dal\", \"grams\": 60}, {\"food_id\": \"palak\", \"grams\": 70}, {\"food_id\": \"tomato\", \"grams\": 30}, ",
+        "latency_ms": 18874,
+        "valid_ids": true,
+        "cost": 323.6,
+        "within_budget": true,
+        "adequacy": {
+          "energy": 42.8,
+          "protein": 48.4,
+          "fibre": 77.0,
+          "calcium": 20.3,
+          "iron": 26.6,
+          "vit_a": 18.7,
+          "folate": 51.6,
+          "vit_c": 103.4,
+          "zinc": 26.8
+        },
+        "targets_met": 1,
+        "days": 7,
+        "passes": false
+      },
+      {
+        "household": "H5 migrant worker",
+        "diet": "egg",
+        "budget": 280,
+        "error": "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, ",
+        "passes": false
+      },
+      {
+        "household": "H6 lactating mother",
+        "diet": "nonveg",
+        "budget": 840,
+        "raw_excerpt": "{\"days\": [{\"day\": 1, \"meals\": [{\"meal\": \"breakfast\", \"dish_en\": \"Poha with peanuts\", \"dish_hi\": \"पोहे और मूंगफली\", \"ingredients\": [{\"food_id\": \"poha\", \"grams\": 100}, {\"food_id\": \"peanut\", \"grams\": 20}, {\"food_id\": \"onion\", \"grams\": 30}, {\"food_id\": \"tomato\", \"grams\": 30}, {\"food_id\": \"mustard_oil\", \"grams\": 5}], \"recipe\": [\"Heat oil, sauté onions and tomatoes, add poha and peanuts, cook 5 minutes.\", \"Season and serve hot.\"]}, {\"meal\": \"lunch\", \"dish_en\": \"Chicken rice with spinach\", \"dish_hi\": \"चिकन चावल और पालक\", \"ingredients\": [{\"food_id\": \"rice\", \"grams\": 150}, {\"food_id\": \"chicken\", \"grams",
+        "latency_ms": 9940,
+        "valid_ids": false,
+        "cost": 429.5,
+        "within_budget": true,
+        "adequacy": {
+          "energy": 23.2,
+          "protein": 40.8,
+          "fibre": 40.3,
+          "calcium": 15.1,
+          "iron": 20.1,
+          "vit_a": 8.9,
+          "folate": 31.7,
+          "vit_c": 54.3,
+          "zinc": 21.8
+        },
+        "targets_met": 0,
+        "days": 7,
+        "passes": false
+      },
+      {
+        "household": "H1 rural family of 5",
+        "diet": "veg",
+        "budget": 1400,
+        "error": "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, ",
+        "passes": false
+      },
+      {
+        "household": "H2 family of 4",
+        "diet": "egg",
+        "budget": 1120,
+        "raw_excerpt": "{\"days\": [{\"day\": 1, \"meals\": [{\"meal\": \"breakfast\", \"dish_en\": \"Poha with peas and peanuts\", \"dish_hi\": \"पोहे मटर और मूंगफली\", \"ingredients\": [{\"food_id\": \"poha\", \"grams\": 100}, {\"food_id\": \"peas\", \"grams\": 30}, {\"food_id\": \"peanut\", \"grams\": 10}, {\"food_id\": \"mustard_oil\", \"grams\": 5}, {\"food_id\": \"salt\", \"grams\": 2}], \"recipe\": [\"Heat oil, add peas and peanuts, then stir‑fry poha until fluffy.\", \"Season with salt and serve hot.\"]}, {\"meal\": \"lunch\", \"dish_en\": \"Rice, dal, and mixed vegetable curry\", \"dish_hi\": \"चावल, दाल और मिश्रित सब्ज़ी करी\", \"ingredients\": [{\"food_id\": \"rice\", \"grams\": 1",
+        "latency_ms": 9969,
+        "valid_ids": false,
+        "cost": 348.1,
+        "within_budget": true,
+        "adequacy": {
+          "energy": 23.3,
+          "protein": 48.0,
+          "fibre": 45.1,
+          "calcium": 13.3,
+          "iron": 23.6,
+          "vit_a": 10.9,
+          "folate": 42.2,
+          "vit_c": 60.4,
+          "zinc": 25.7
+        },
+        "targets_met": 0,
+        "days": 7,
+        "passes": false
+      },
+      {
+        "household": "H3 pregnant mother",
+        "diet": "nonveg",
+        "budget": 840,
+        "error": "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, ",
+        "passes": false
+      },
+      {
+        "household": "H4 elderly couple",
+        "diet": "veg",
+        "budget": 560,
+        "raw_excerpt": "{\"days\": [{\"day\": 1, \"meals\": [{\"meal\": \"breakfast\", \"dish_en\": \"Poha with peanuts\", \"dish_hi\": \"पोहे मूंगफली के साथ\", \"ingredients\": [{\"food_id\": \"poha\", \"grams\": 100}, {\"food_id\": \"peanut\", \"grams\": 10}, {\"food_id\": \"onion\", \"grams\": 30}, {\"food_id\": \"tomato\", \"grams\": 20}, {\"food_id\": \"mustard_oil\", \"grams\": 5}], \"recipe\": [\"Heat oil, sauté onion and tomato; add poha and peanuts and cook till fluffy.\"]}, {\"meal\": \"lunch\", \"dish_en\": \"Rice, dal and mixed veg\", \"dish_hi\": \"चावल, दाल और मिश्रित सब्ज़ी\", \"ingredients\": [{\"food_id\": \"rice\", \"grams\": 150}, {\"food_id\": \"toor_dal\", \"grams\": 50}, {\"",
+        "latency_ms": 7362,
+        "valid_ids": false,
+        "cost": 316.6,
+        "within_budget": true,
+        "adequacy": {
+          "energy": 47.6,
+          "protein": 61.0,
+          "fibre": 101.5,
+          "calcium": 21.4,
+          "iron": 35.2,
+          "vit_a": 16.1,
+          "folate": 59.1,
+          "vit_c": 100.4,
+          "zinc": 33.5
+        },
+        "targets_met": 2,
+        "days": 7,
+        "passes": false
+      },
+      {
+        "household": "H5 migrant worker",
+        "diet": "egg",
+        "budget": 280,
+        "error": "Groq HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kz0mnagqffrt49gv25yqwa9e` service tier `on_demand` on tokens per day (TPD): Limit 200000, ",
+        "passes": false
+      },
+      {
+        "household": "H6 lactating mother",
+        "diet": "nonveg",
+        "budget": 840,
+        "raw_excerpt": "{\"days\": [{\"day\": 1, \"meals\": [{\"meal\": \"breakfast\", \"dish_en\": \"Plain Rice\", \"dish_hi\": \"सादा चावल\", \"ingredients\": [{\"food_id\": \"rice\", \"grams\": 150}, {\"food_id\": \"milk\", \"grams\": 200}], \"recipe\": [\"Cook rice with water.\", \"Serve hot with milk.\"]}, {\"meal\": \"lunch\", \"dish_en\": \"Dal and Vegetable Curry with Roti\", \"dish_hi\": \"दाल और सब्ज़ी करी रोटी के साथ\", \"ingredients\": [{\"food_id\": \"toor_dal\", \"grams\": 80}, {\"food_id\": \"potato\", \"grams\": 100}, {\"food_id\": \"tomato\", \"grams\": 50}, {\"food_id\": \"onion\", \"grams\": 30}, {\"food_id\": \"atta\", \"grams\": 120}], \"recipe\": [\"Cook dal with water and spice",
+        "latency_ms": 47326,
+        "valid_ids": false,
+        "cost": 449.6,
+        "within_budget": true,
+        "adequacy": {
+          "energy": 23.7,
+          "protein": 48.6,
+          "fibre": 42.1,
+          "calcium": 16.8,
+          "iron": 22.3,
+          "vit_a": 9.1,
+          "folate": 32.9,
+          "vit_c": 44.7,
+          "zinc": 24.6
+        },
+        "targets_met": 0,
+        "days": 7,
+        "passes": false
+      }
+    ]
+  }
+}

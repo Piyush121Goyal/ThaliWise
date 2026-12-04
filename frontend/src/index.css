@@ -1,0 +1,31 @@
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Nirmala UI", system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Nirmala UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html { -webkit-text-size-adjust: 100%; color-scheme: dark; }
+body { font-family: var(--font-sans); background: #000; color: #fff; }
+select option { background: #111; color: #fff; }
+input[type=number]::-webkit-inner-spin-button, input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=number] { -moz-appearance: textfield; }
+
+/* soft white halo behind the hero mark */
+.halo { background: radial-gradient(circle at center, rgba(255,255,255,.55) 0%, rgba(255,255,255,.16) 32%, rgba(255,255,255,.04) 55%, transparent 70%); }
+.card { background: #0a0a0a; border: 1px solid rgba(255,255,255,.10); }
+.card-hi { background: linear-gradient(180deg, #141414 0%, #0a0a0a 100%); border: 1px solid rgba(255,255,255,.14); }
+
+@media print {
+  header, button, [role=tablist], .no-print { display: none !important; }
+  .fixed { display: none !important; }
+  body, .card, .card-hi { background: #fff !important; color: #000 !important; }
+  * { color: #000 !important; border-color: #ccc !important; }
+}
