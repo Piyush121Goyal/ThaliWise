@@ -18,7 +18,7 @@ daily quota (200k tokens) is used up, plans fall back to the template writer in 
 
 ## Test and evaluate
 ```bash
-cd backend && pytest --cov=app          # 34 backend tests (always offline), 90% coverage
+cd backend && pytest --cov=app          # 35 backend tests (always offline), 90% coverage
 cd frontend && npm test                 # 6 frontend tests
 cd backend && python -m eval.evaluate   # 720-scenario evaluation (+ live LLM evaluation if a key is set)
 python eval/charts.py <out_dir>         # report charts

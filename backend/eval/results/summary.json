@@ -2,31 +2,31 @@
   "matrix": {
     "n_runs": 720,
     "status_counts": {
-      "optimal": 161,
-      "guidelines_relaxed": 144,
-      "budget_limited": 415,
+      "optimal": 142,
+      "guidelines_relaxed": 133,
+      "budget_limited": 445,
       "infeasible": 0
     },
-    "adequate_runs": 305,
+    "adequate_runs": 275,
     "pct_targets_met_95_in_adequate": 100.0,
-    "min_adequacy_in_adequate": 98.6,
+    "min_adequacy_in_adequate": 95.0,
     "cost_within_budget_pct": 100.0,
     "budget_limited_mean_adequacy": {
-      "energy": 71.6,
-      "protein": 115.6,
-      "fibre": 196.0,
-      "calcium": 79.7,
-      "iron": 111.0,
-      "vit_a": 94.2,
-      "folate": 136.8,
-      "vit_c": 105.7,
-      "zinc": 83.9
+      "energy": 68.4,
+      "protein": 114.0,
+      "fibre": 185.8,
+      "calcium": 77.7,
+      "iron": 107.1,
+      "vit_a": 93.5,
+      "folate": 134.7,
+      "vit_c": 104.2,
+      "zinc": 81.0
     },
     "solve_ms": {
-      "mean": 11.5,
-      "p50": 12.6,
-      "p95": 17.6,
-      "max": 34.2
+      "mean": 12.9,
+      "p50": 12.9,
+      "p95": 21.7,
+      "max": 74.1
     },
     "status_by_ppd": {
       "20": {
@@ -36,58 +36,58 @@
       },
       "25": {
         "optimal": 0,
-        "guidelines_relaxed": 8,
-        "budget_limited": 136
+        "guidelines_relaxed": 4,
+        "budget_limited": 140
       },
       "30": {
         "optimal": 0,
-        "guidelines_relaxed": 41,
-        "budget_limited": 103
+        "guidelines_relaxed": 29,
+        "budget_limited": 115
       },
       "40": {
-        "optimal": 47,
-        "guidelines_relaxed": 69,
-        "budget_limited": 28
+        "optimal": 36,
+        "guidelines_relaxed": 72,
+        "budget_limited": 36
       },
       "50": {
-        "optimal": 114,
-        "guidelines_relaxed": 26,
-        "budget_limited": 4
+        "optimal": 106,
+        "guidelines_relaxed": 28,
+        "budget_limited": 10
       }
     },
     "adequate_share_lowbudget": {
       "no_pds": 0.0,
-      "with_pds": 5.6
+      "with_pds": 2.8
     },
     "min_cost_ppd": {
       "H1 rural family of 5|delhi|veg": 44.4,
-      "H1 rural family of 5|delhi|egg": 44.4,
-      "H1 rural family of 5|delhi|nonveg": 44.4,
+      "H1 rural family of 5|delhi|egg": 46.0,
+      "H1 rural family of 5|delhi|nonveg": 49.3,
       "H1 rural family of 5|delhi|jain": 45.7,
       "H1 rural family of 5|lucknow|veg": 41.8,
-      "H1 rural family of 5|lucknow|egg": 41.8,
-      "H1 rural family of 5|lucknow|nonveg": 41.8,
+      "H1 rural family of 5|lucknow|egg": 43.3,
+      "H1 rural family of 5|lucknow|nonveg": 46.5,
       "H1 rural family of 5|lucknow|jain": 42.9,
       "H1 rural family of 5|patna|veg": 41.3,
-      "H1 rural family of 5|patna|egg": 41.3,
-      "H1 rural family of 5|patna|nonveg": 41.3,
+      "H1 rural family of 5|patna|egg": 42.8,
+      "H1 rural family of 5|patna|nonveg": 45.8,
       "H1 rural family of 5|patna|jain": 42.5,
       "H2 family of 4|delhi|veg": 40.6,
-      "H2 family of 4|delhi|egg": 40.6,
-      "H2 family of 4|delhi|nonveg": 40.6,
+      "H2 family of 4|delhi|egg": 42.1,
+      "H2 family of 4|delhi|nonveg": 45.3,
       "H2 family of 4|delhi|jain": 42.1,
       "H2 family of 4|lucknow|veg": 38.4,
-      "H2 family of 4|lucknow|egg": 38.4,
-      "H2 family of 4|lucknow|nonveg": 38.4,
+      "H2 family of 4|lucknow|egg": 39.7,
+      "H2 family of 4|lucknow|nonveg": 42.8,
       "H2 family of 4|lucknow|jain": 39.6,
       "H2 family of 4|patna|veg": 38.0,
-      "H2 family of 4|patna|egg": 38.0,
-      "H2 family of 4|patna|nonveg": 38.0,
+      "H2 family of 4|patna|egg": 39.3,
+      "H2 family of 4|patna|nonveg": 42.2,
       "H2 family of 4|patna|jain": 39.1
     },
     "pds_min_cost_saving_pct": {
-      "mean": 12.5,
-      "min": 7.9,
+      "mean": 12.1,
+      "min": 7.5,
       "max": 16.3
     }
   },
@@ -96,49 +96,49 @@
       "900": {
         "status": "budget_limited",
         "cost": 900.27,
-        "ms_median": 14.2,
-        "ms_max": 18.6
+        "ms_median": 14.0,
+        "ms_max": 20.8
       },
       "1300": {
         "status": "guidelines_relaxed",
         "cost": 1265.48,
-        "ms_median": 9.0,
-        "ms_max": 14.8
+        "ms_median": 8.9,
+        "ms_max": 10.1
       },
       "2500": {
         "status": "optimal",
         "cost": 1554.52,
-        "ms_median": 4.6,
-        "ms_max": 5.8
+        "ms_median": 4.9,
+        "ms_max": 5.7
       }
     },
     "PULP_CBC_CMD": {
       "900": {
         "status": "budget_limited",
         "cost": 900.67,
-        "ms_median": 160.9,
-        "ms_max": 180.9
+        "ms_median": 153.0,
+        "ms_max": 1321.5
       },
       "1300": {
         "status": "guidelines_relaxed",
         "cost": 1265.48,
-        "ms_median": 99.4,
-        "ms_max": 119.3
+        "ms_median": 112.0,
+        "ms_max": 132.5
       },
       "2500": {
         "status": "optimal",
         "cost": 1554.52,
-        "ms_median": 46.4,
-        "ms_max": 65.8
+        "ms_median": 60.1,
+        "ms_max": 72.8
       }
     },
     "same_cost_both_solvers": true
   },
   "pipeline": {
     "n": 60,
-    "p50_ms": 109.4,
-    "p95_ms": 126.8,
-    "max_ms": 134.3,
+    "p50_ms": 107.1,
+    "p95_ms": 150.6,
+    "max_ms": 166.9,
     "template_validation_pass_pct": 100.0
   },
   "habitual": {
